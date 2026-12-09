@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Light Theme Palette — Off-White Canvas, Charcoal Ink, Muted Lavender-Blue Accents */
+  --color-canvas: #fafbfd;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f4f6fa;
+
+  --color-ink: #181c24;
+  --color-ink-secondary: #434b5c;
+  --color-ink-muted: #667085;
+
+  --color-accent: #5856d6;
+  --color-accent-hover: #4745c2;
+  --color-accent-soft: #f1f1fc;
+  --color-accent-border: #dcdcfb;
+
+  --color-slate-blue: #4a6fa5;
+  --color-slate-blue-soft: #eef3fa;
+
+  --color-status-success: #256d4f;
+  --color-status-success-soft: #edf7f2;
+  --color-status-amber: #8a5a19;
+  --color-status-amber-soft: #fdf6e9;
+
+  --color-border: #e5e8f0;
+  --color-border-strong: #d0d6e4;
+
+  /* Subtle Shadows */
+  --shadow-card: 0 1px 2px rgba(24, 28, 36, 0.04), 0 4px 16px rgba(24, 28, 36, 0.03);
+  --shadow-card-hover: 0 4px 12px rgba(24, 28, 36, 0.06), 0 12px 28px rgba(88, 86, 214, 0.07);
+  --shadow-nav: 0 1px 0 rgba(229, 232, 240, 0.85), 0 4px 20px rgba(24, 28, 36, 0.04);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.75rem;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    line-height: 1.65;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent-hover);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
