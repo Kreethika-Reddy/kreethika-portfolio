@@ -49,7 +49,6 @@ kreethika-portfolio/
 
 1. **Replace Resume PDF:** Put your final resume PDF at `public/resume.pdf`.
 2. **Add Remaining Project URL:** Update any remaining `githubUrl` in `src/data/projects.js` once its repository is published.
-3. **Optional Contact Form Backend:** `Contact.jsx` currently validates inputs client-side and launches a pre-filled `mailto:` draft. To send submissions directly without opening an email client, connect a form backend such as Formspree, EmailJS, or a serverless API route.
 
 ## Local Development
 
